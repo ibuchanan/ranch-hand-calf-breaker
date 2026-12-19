@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this skill, please cite it using this metadata.
+title: start-to-git
+type: software
+license: Apache-2.0
+authors:
+  - name: ibuchanan
+references:
+  - type: website
+    title: Checkpointing
+    authors:
+      - name: Anthropic
+    url: https://code.claude.com/docs/en/checkpointing
+  - type: website
+    title: Git integration
+    authors:
+      - name: Aider
+    url: https://aider.chat/docs/git.html
+  - type: website
+    title: Forge CLI overview
+    authors:
+      - name: Atlassian
+    url: https://developer.atlassian.com/platform/forge/cli-reference/
+  - type: website
+    title: Forge has started leaving unexpected folders in our local git clone
+    authors:
+      - name: scottohara
+    url: https://community.developer.atlassian.com/t/forge-has-started-leaving-unexpected-folders-in-our-local-git-clone/102656
+  - type: website
+    title: Atlassian staff follow-up on Forge tunnel output
+    authors:
+      - name: HeyJoe
+    url: https://community.developer.atlassian.com/t/forge-has-started-leaving-unexpected-folders-in-our-local-git-clone/102656/5
